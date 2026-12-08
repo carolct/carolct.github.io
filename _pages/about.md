@@ -114,7 +114,7 @@ Hsinchu, Taiwan
 San Francisco Bay Area, CA<br>
 U.S. work authorization: EAD
 
-[Email](mailto:carol.chou.tun@gmail.com) · [LinkedIn](https://www.linkedin.com/in/carolchoutun/) · [GitHub](https://github.com/carolct) · [Google Scholar](https://scholar.google.com/citations?user=3yH9i58AAAAJ) · [Download General CV](/resume/Chiao-Tung%20Chan_Resume.pdf)
+[Email](mailto:carol.chou.tun@gmail.com) · [LinkedIn](https://www.linkedin.com/in/carolchoutun/) · [GitHub](https://github.com/carolct) · [Google Scholar](https://scholar.google.com/citations?user=3yH9i58AAAAJ) · [Download General CV](/resume/Chiao_Tung_Chan_CV_General_Robotics_Engineer.pdf)
 
 <span class='anchor' id='-visitors'></span>
 
