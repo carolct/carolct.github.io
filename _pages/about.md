@@ -37,7 +37,7 @@ In phase two, I moved localization and scoring to cloud computation while retain
 
 ## Multi-Object Tracking & Sensor Fusion
 
-Built a modular C++/ROS tracker that fused PTP-timestamped camera, LiDAR, and radar detections. The tracker used IMM-UKF motion estimation with constant-velocity, turning, and stationary models, together with Mahalanobis gating and Munkres assignment.
+Built a modular C++/ROS tracker fusing camera, LiDAR, and radar detections, using PTP-synchronized timestamps for LiDAR/radar and capture timestamps for cameras. The tracker used IMM-UKF motion estimation with constant-velocity, turning, and stationary models, together with Mahalanobis gating and Munkres assignment.
 
 A roughly **200 ms replay window** allowed the tracker to incorporate delayed observations, including camera detections with about 150 ms latency. I also combined geometric LiDAR clusters with AI 3D detections to retain coverage outside trained object classes and correct occlusion-induced centroid shifts.
 
