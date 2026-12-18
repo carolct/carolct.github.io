@@ -13,7 +13,7 @@ redirect_from:
 ## Robotics & Autonomous Systems Engineer
 
 **Perception · Localization · Tracking · Sensor Fusion**<br>
-San Francisco Bay Area, CA · U.S. work authorization: EAD
+San Francisco Bay Area, CA · U.S. Permanent Resident (Green Card Holder) · No visa sponsorship required
 
 I'm a robotics and autonomous systems engineer with 7+ years of hands-on experience building perception, map-based localization, multi-object tracking, and sensor fusion software.
 
@@ -112,7 +112,7 @@ Hsinchu, Taiwan
 # Contact
 
 San Francisco Bay Area, CA<br>
-U.S. work authorization: EAD
+U.S. Permanent Resident (Green Card Holder) · No visa sponsorship required
 
 [Email](mailto:carol.chou.tun@gmail.com) · [LinkedIn](https://www.linkedin.com/in/carolchoutun/) · [GitHub](https://github.com/carolct) · [Google Scholar](https://scholar.google.com/citations?user=3yH9i58AAAAJ) · [Download General CV](/resume/Chiao_Tung_Chan_CV_General_Robotics_Engineer.pdf)
 
